@@ -1,9 +1,9 @@
 {
  "league_id": 455752333,
  "season": 2027,
- "pulled_nz": "2026-11-24T06:45",
- "current_matchup_period": 6,
- "current_scoring_period": 35,
+ "pulled_nz": "2026-12-01T06:40",
+ "current_matchup_period": 7,
+ "current_scoring_period": 42,
  "teams": {
   "CAN": "Canterbury Earthshakers",
   "AKL": "Auckland Marauders",
@@ -18,66 +18,66 @@
  },
  "standings": {
   "AKL": [
-   4,
+   5,
    1,
    0
   ],
   "CAN": [
-   3,
+   4,
    2,
    0
   ],
   "SOU": [
-   3,
+   4,
    2,
    0
   ],
   "WLG": [
    3,
-   2,
-   0
-  ],
-  "TAS": [
-   3,
-   2,
-   0
-  ],
-  "MAR": [
-   3,
-   2,
-   0
-  ],
-  "HWK": [
-   2,
    3,
    0
   ],
   "MAN": [
-   2,
+   3,
    3,
    0
   ],
-  "OTG": [
-   1,
+  "TAS": [
+   3,
+   3,
+   0
+  ],
+  "MAR": [
+   3,
+   3,
+   0
+  ],
+  "HWK": [
+   2,
    4,
    0
   ],
   "NTH": [
-   1,
+   2,
    4,
+   0
+  ],
+  "OTG": [
+   1,
+   5,
    0
   ]
  },
  "season_adds": {
   "CAN": 15,
-  "AKL": 8,
+  "AKL": 10,
   "MAR": 4,
-  "SOU": 6,
-  "MAN": 7,
-  "WLG": 10,
+  "SOU": 8,
+  "MAN": 9,
+  "WLG": 13,
   "TAS": 3,
-  "NTH": 10,
-  "HWK": 10,
+  "NTH": 11,
+  "HWK": 11,
   "OTG": 4
  },
  "divisions": {
