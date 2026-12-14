@@ -1,9 +1,9 @@
 {
  "league_id": 455752333,
  "season": 2027,
- "pulled_nz": "2026-12-08T06:50",
- "current_matchup_period": 8,
- "current_scoring_period": 49,
+ "pulled_nz": "2026-12-15T07:15",
+ "current_matchup_period": 9,
+ "current_scoring_period": 56,
  "teams": {
   "CAN": "Canterbury Earthshakers",
   "AKL": "Auckland Marauders",
@@ -19,66 +19,66 @@
  "standings": {
   "AKL": [
    6,
-   1,
-   0
-  ],
-  "CAN": [
-   4,
-   3,
+   2,
    0
   ],
   "SOU": [
-   4,
+   5,
    3,
    0
   ],
   "MAN": [
-   4,
+   5,
    3,
+   0
+  ],
+  "CAN": [
+   4,
+   4,
    0
   ],
   "MAR": [
    4,
-   3,
+   4,
    0
   ],
   "WLG": [
-   3,
+   4,
    4,
    0
   ],
   "HWK": [
-   3,
+   4,
+   4,
+   0
+  ],
+  "NTH": [
+   4,
    4,
    0
   ],
   "TAS": [
    3,
-   4,
-   0
-  ],
-  "NTH": [
-   3,
-   4,
+   5,
    0
   ],
   "OTG": [
    1,
-   6,
+   7,
    0
   ]
  },
  "season_adds": {
-  "AKL": 11,
-  "CAN": 16,
+  "AKL": 14,
   "SOU": 8,
   "MAN": 9,
+  "CAN": 17,
   "MAR": 4,
-  "WLG": 16,
-  "HWK": 17,
+  "WLG": 17,
+  "HWK": 20,
+  "NTH": 12,
   "TAS": 3,
-  "NTH": 11,
-  "OTG": 4
+  "OTG": 5
  },
  "divisions": {
   "TE IKA-A-MAUI": [
@@ -120,7 +120,7 @@
    "streams": 19,
    "reserve_injury": 6,
    "reserve_playoffs": 6,
-   "streams_used": 1
+   "streams_used": 2
   }
  }
 }
