@@ -1,9 +1,9 @@
 {
  "league_id": 455752333,
  "season": 2027,
- "pulled_nz": "2026-12-15T07:15",
- "current_matchup_period": 9,
- "current_scoring_period": 56,
+ "pulled_nz": "2026-12-22T07:00",
+ "current_matchup_period": 10,
+ "current_scoring_period": 63,
  "teams": {
   "CAN": "Canterbury Earthshakers",
   "AKL": "Auckland Marauders",
@@ -18,67 +18,67 @@
  },
  "standings": {
   "AKL": [
-   6,
+   7,
    2,
+   0
+  ],
+  "CAN": [
+   5,
+   4,
+   0
+  ],
+  "MAN": [
+   6,
+   3,
+   0
+  ],
+  "NTH": [
+   5,
+   4,
    0
   ],
   "SOU": [
    5,
-   3,
-   0
-  ],
-  "MAN": [
-   5,
-   3,
-   0
-  ],
-  "CAN": [
-   4,
    4,
    0
   ],
   "MAR": [
    4,
-   4,
+   5,
    0
   ],
   "WLG": [
    4,
-   4,
+   5,
    0
   ],
   "HWK": [
    4,
-   4,
-   0
-  ],
-  "NTH": [
-   4,
-   4,
+   5,
    0
   ],
   "TAS": [
    3,
-   5,
+   6,
    0
   ],
   "OTG": [
-   1,
+   2,
    7,
    0
   ]
  },
  "season_adds": {
-  "AKL": 14,
-  "SOU": 8,
+  "AKL": 17,
+  "CAN": 18,
   "MAN": 9,
-  "CAN": 17,
+  "NTH": 13,
+  "SOU": 10,
   "MAR": 4,
-  "WLG": 17,
+  "WLG": 19,
   "HWK": 20,
-  "NTH": 12,
   "TAS": 3,
-  "OTG": 5
+  "OTG": 6
  },
  "divisions": {
   "TE IKA-A-MAUI": [
